@@ -110,4 +110,6 @@ document.addEventListener('submit', e => {
 addEventListener('hashchange', () => render(true));
 $('#alert').innerHTML = '<strong>⚠ SIMULASI peringatan dini:</strong> contoh hujan lebat di Tarakan. Bukan peringatan resmi BMKG. <a href="#/informasi/cuaca">Detail</a>';
 render();
- 
+
+
+//ini update an gina2
