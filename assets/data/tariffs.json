@@ -1,0 +1,18 @@
+[
+ {"id":"cuaca-acara","nama":"Cuaca acara/olahraga","min":100000,"maks":100000,"faktor":["lokasi","hari"],"unit":"juwata"},
+ {"id":"radar-10-menit","nama":"Data radar per 10 menit","min":70000,"maks":70000,"faktor":["data","lokasi"],"unit":"belum"},
+ {"id":"klaim-meteorologi","nama":"Klaim asuransi meteorologi","min":175000,"maks":175000,"faktor":["lokasi","hari"],"unit":"juwata"},
+ {"id":"klaim-geofisika","nama":"Klaim asuransi gempa/petir","min":185000,"maks":185000,"faktor":["lokasi","hari"],"unit":"upt"},
+ {"id":"rute-pelayaran","nama":"Rute pelayaran","min":250000,"maks":250000,"faktor":["rute","hari"],"unit":"juwata"},
+ {"id":"cuaca-pelabuhan","nama":"Cuaca pelabuhan","min":225000,"maks":225000,"faktor":["lokasi","hari"],"unit":"juwata"},
+ {"id":"lepas-pantai","nama":"Pengeboran lepas pantai","min":330000,"maks":330000,"faktor":["dokumen","lokasi","hari"],"unit":"belum"},
+ {"id":"hujan-bulanan","nama":"Analisis hujan bulanan","min":65000,"maks":65000,"faktor":["buku"],"unit":"upt"},
+ {"id":"prakiraan-musim","nama":"Prakiraan musim","min":230000,"maks":230000,"faktor":["buku"],"unit":"upt"},
+ {"id":"peta-kegempaan","nama":"Peta kegempaan konstruksi","min":250000,"maks":250000,"faktor":["provinsi","tahun"],"unit":"upt"},
+ {"id":"atlas-iklim","nama":"Atlas iklim 30 tahun","min":1500000,"maks":1500000,"faktor":["buku"],"unit":"upt"},
+ {"id":"kajian-meteorologi","nama":"Kajian teknis meteorologi","min":3750000,"maks":3750000,"faktor":["lokasi"],"unit":"belum"},
+ {"id":"analisis-klimatologi","nama":"Analisis klimatologi","min":9500000,"maks":9500000,"faktor":["lokasi"],"unit":"upt"},
+ {"id":"kajian-geofisika","nama":"Kajian pendahuluan geofisika","min":12300000,"maks":12300000,"faktor":["lokasi"],"unit":"upt"},
+ {"id":"kalibrasi","nama":"Pengujian/kalibrasi","min":50000,"maks":3040000,"faktor":["unit"],"unit":"upt"},
+ {"id":"sewa-alat","nama":"Sewa peralatan","min":60000,"maks":600000,"faktor":["satuan sewa"],"unit":"belum"}
+]
